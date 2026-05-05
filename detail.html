@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数字化造型语言 - 何昱璇</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .detail-page {
+            min-height: 100vh;
+            padding-top: 100px;
+            background-image: url('images/bg-texture.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        .detail-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 40px;
+            padding: 10px 25px;
+            background-color: var(--text-main);
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: all 0.3s;
+        }
+        .back-btn:hover {
+            background-color: transparent;
+            color: var(--text-main);
+        }
+        .detail-title {
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 50px;
+            text-align: center;
+            letter-spacing: 2px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        .gallery-item {
+            background: var(--card-bg);
+            padding: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            max-height: 500px;
+            object-fit: contain;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <h1 class="logo">Yuxuan HE</h1>
+            <ul class="nav-links">
+                <li><a href="index.html#home">首页</a></li>
+                <li><a href="index.html#about">关于我</a></li>
+                <li><a href="index.html#portfolio">作品集</a></li>
+                <li><a href="index.html#contact">联系</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="detail-page">
+        <div class="detail-container">
+            <a href="index.html#portfolio" class="back-btn">← 返回作品集</a>
+            <h2 class="detail-title">数字化造型语言</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="images/work1.png" alt="作品1">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/work2.png" alt="作品2">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/work3.png" alt="作品3">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 何昱璇. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

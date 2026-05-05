@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>何昱璇 - 个人展示</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <h1 class="logo">Yuxuan HE</h1>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#portfolio">作品集</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 首页 Hero 区域 -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <span class="greeting">你好，我是</span>
+            <h2 class="name">何昱璇</h2>
+            <p class="major">艺术与科技中德（2+2） | 浙江万里学院</p>
+            <a href="#about" class="btn btn-primary">关于我</a>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="section">
+        <div class="container">
+            <h3 class="section-title">关于我</h3>
+            <div class="about-card">
+                <p>我是一名来自浙江万里学院钱湖校区的大学生。作为一名艺术与科技专业的学生，我致力于探索创意设计与前沿技术的结合点。</p>
+                <p>学号：2024014738</p>
+                <p class="mbti">MBTI：ESFP</p>
+                <div class="hobbies">
+                    <span>兴趣爱好：</span>
+                    <span class="hobby-tag">跳舞</span>
+                    <span class="hobby-tag">旅游</span>
+                </div>
+                <a href="#portfolio" class="btn btn-secondary">精选作品</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品集 -->
+    <section id="portfolio" class="section bg-light">
+        <div class="container">
+            <h3 class="section-title">精选作品</h3>
+            <div class="portfolio-grid">
+                <!-- 占位作品卡片 -->
+                <a href="detail.html" class="card-link">
+                    <div class="card">
+                        <div class="card-image"></div>
+                        <h4>数字化造型语言</h4>
+                        <p>探索形态与数字技术的融合表达。</p>
+                    </div>
+                </a>
+                <a href="detail2.html" class="card-link">
+                    <div class="card">
+                        <div class="card-image"></div>
+                        <h4>数字媒体互动艺术</h4>
+                        <p>创造沉浸式交互体验与感官反馈。</p>
+                    </div>
+                </a>
+                <a href="detail3.html" class="card-link">
+                    <div class="card">
+                        <div class="card-image"></div>
+                        <h4>数字影像</h4>
+                        <p>捕捉光影瞬间的动态视觉叙事。</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="section">
+        <div class="container contact-section">
+            <h3 class="section-title">联系我</h3>
+            <p style="margin-bottom: 30px; color: var(--text-sub);">期待与你交流艺术与科技的无限可能。</p>
+            
+            <div class="contact-form">
+                <form action="mailto:3411105748@qq.com" method="post" enctype="text/plain">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="你的姓名" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="你的邮箱" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="主题">
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="留言内容" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">发送邮件</button>
+                </form>
+            </div>
+            
+            <p class="email-direct" style="margin-top: 30px;">
+                或直接发送邮件至：<a href="mailto:3411105748@qq.com" class="email-link">3411105748@qq.com</a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 何昱璇. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
